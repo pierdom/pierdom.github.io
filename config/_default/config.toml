@@ -40,3 +40,8 @@ buildFuture = false
 
 [outputs]
   home = ["HTML", "RSS", "JSON", "llms"]
+
+# Content pages are written as .html files. Hugo (since ~0.162) refuses text/html
+# content unless it is explicitly allowed here.
+[security]
+  allowContent = ['.*']

@@ -25,7 +25,7 @@ Pierdomenico "Piero" Fiadino is a **data and analytics leader in commercial B2B/
 
 {{- range slice "/about" "/jobs" "/education" }}
 {{- with site.GetPage . }}
-- [{{ .Title }}]({{ .Permalink }}): {{ .Params.description }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 {{- end }}
 {{- end }}
 - [Research archive (2012–2018)]({{ (site.GetPage "/publications").Permalink }}): historical record of peer-reviewed output from the PhD and R&D years. Not indicative of current role.
