@@ -1,4 +1,4 @@
-locale = "en"
+locale = "en-US"
 label = "English"
 weight = 1
 title = "Pierdomenico (Piero) Fiadino - Data Leader in B2B SaaS"
@@ -11,7 +11,7 @@ title = "Pierdomenico (Piero) Fiadino - Data Leader in B2B SaaS"
   logo = "img/r2d2_xs.png"
   # Short name for the header bar; the long `title` above is kept for SEO/<title>.
   headerTitle = "Pierdomenico Fiadino"
-  description = "Pierdomenico Fiadino — Data and analytics leader in B2B/B2C SaaS. Senior Director, Head of Data & Insights at Moss. Since 2018 has built and scaled data functions in commercial product companies (Docplanner, Bird, Bitpanda, Typeform), from zero-to-one teams to a 40-person global department."
+  description = "Pierdomenico Fiadino is a data and analytics leader in B2B/B2C SaaS, with 16 years in data science and analytics. Senior Director, Head of Data & Insights at Moss. Since 2018 he has built and scaled data functions in commercial product companies (Docplanner, Bird, Bitpanda, Typeform), from zero-to-one teams to a 40-person global department."
   copyright = "©2026 All Rights Reserved"
 
 [params.author]
