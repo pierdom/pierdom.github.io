@@ -9,10 +9,7 @@
     {{ with .Site.Language.Locale }}"inLanguage": "{{ . }}",{{ end }}
     "url": {{ site.Home.Permalink | safeURL }},
     {{ with .Site.Params.keywords }}"keywords": {{ . }},{{ end }}
-    "publisher" : {
-      "@type": "Person",
-      "name": "{{ .Site.Params.Author.name | safeJS }}"
-    }
+    "publisher" : { "@id": {{ printf "%s#person" site.Home.Permalink }} }
   }
   </script>
 {{ else }}
@@ -26,11 +23,7 @@
     {{ with .Description }}"description": "{{ . | safeJS }}",{{ end }}
     {{ with .Site.Language.Locale }}"inLanguage": "{{ . }}",{{ end }}
     "url" : {{ .Permalink }},
-    "mainEntity": {
-      "@type": "Person",
-      "name": "{{ .Site.Params.Author.name | safeJS }}",
-      "url": {{ site.Home.Permalink | safeURL }}
-    },
+    "mainEntity": { "@id": {{ printf "%s#person" site.Home.Permalink }} },
     {{ with .Lastmod }}"dateModified": "{{ .Format $iso8601 }}",{{ end }}
     "isPartOf": {
       "@type": "WebSite",

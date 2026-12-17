@@ -1,5 +1,6 @@
 ---
 title: ""
+description: "Pierdomenico Fiadino is a data and analytics leader in B2B/B2C SaaS, with 16 years in data science and analytics. Senior Director, Head of Data & Insights at Moss. Since 2018 he has built and scaled data functions in commercial product companies (Docplanner, Bird, Bitpanda, Typeform), from zero-to-one teams to a 40-person global department."
 date: 2025-03-23
 draft: false
 ---

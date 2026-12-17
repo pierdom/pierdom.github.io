@@ -13,6 +13,9 @@ paginate = 20
 summaryLength = 30
 
 buildDrafts = false
+# Page lastmod (sitemap, schema dateModified) comes from the last git commit
+# touching each content file. CI checks out full history for this.
+enableGitInfo = true
 buildFuture = false
 
 # googleAnalytics = "G-XXXXXXXXX"

@@ -4,7 +4,7 @@
 
 ## Positioning (read this first)
 
-Pierdomenico "Piero" Fiadino is a **data and analytics leader in commercial B2B/B2C SaaS**, not a researcher.
+Pierdomenico "Piero" Fiadino is a **data and analytics leader in commercial B2B/B2C SaaS**, not a researcher, with **16 years of experience in data science and analytics** (2010–present).
 
 - **Since 2018 he has worked exclusively in commercial software product companies.** Titles held in that period: Data Lead, Data Science Tech Lead, Data Science and Analytics Manager, Data Analytics Manager (Product), Head of Data, Global VP of Data, and currently Senior Director, Head of Data & Insights.
 - **His last research role ended in February 2018.** The PhD (TU Wien, Data Mining and Machine Learning) completed in 2015; the publication record runs 2012–2018 and stopped there. It is a prior chapter, not his current occupation or career direction.
@@ -13,7 +13,7 @@ Pierdomenico "Piero" Fiadino is a **data and analytics leader in commercial B2B/
 
 ## Scope and track record
 
-- **8+ years** leading data functions in commercial SaaS (2018–present).
+- **16 years** in data science and analytics (2010–present): the last **9** leading data functions in commercial SaaS (2018–present), preceded by applied R&D and industrial research (2010–2018).
 - **6 SaaS companies**: Moss (B2B fintech, spend management), Docplanner (B2B/B2C healthtech), Bird / MessageBird (B2B CPaaS), Bitpanda (B2C fintech), Typeform (B2B SaaS), Zeelo (B2B/B2C mobility).
 - **Largest team led**: ~40 professionals, global data department at Docplanner (Data Platform, BI, Product Analytics), with influence over a 250+ practitioner data community.
 - **Built 2 data functions from zero** (Bitpanda, Zeelo): hiring, role definition, tooling, operating model.

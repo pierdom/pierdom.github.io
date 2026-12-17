@@ -24,6 +24,11 @@
             {{ end }}
           {{ end }}
           {{ if $homepageImage }}
+            {{/* Serve a resized WebP instead of the full-size original (LCP). */}}
+            {{ $heroImage := $homepageImage }}
+            {{ if and (not $disableImageOptimization) (ne $homepageImage.MediaType.SubType "svg") (gt $homepageImage.Width 1920) }}
+              {{ $heroImage = $homepageImage.Resize "1920x webp q78" }}
+            {{ end }}
             {{ $style := "" }}
             {{ $defaultPosition := cond $useDefault site.Params.imagePosition false }}
             {{ with $.Params.imagePosition | default $defaultPosition }}
@@ -32,7 +37,7 @@
             <img
               id="background-image"
               class="nozoom mt-0 mr-0 mb-0 ml-0 h-[1000px] w-full object-cover"
-              src="{{ $homepageImage.RelPermalink }}"
+              src="{{ $heroImage.RelPermalink }}"
               role="presentation"
               {{ if $style }}style="{{ $style | safeCSS }}"{{ end }}>
             <div

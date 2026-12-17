@@ -1,4 +1,7 @@
 User-agent: *
-Disallow: /retro/
-Disallow: /terminal/
-Disallow: /notebook/
+Disallow:
+
+# /retro/, /terminal/ and /notebook/ carry <meta name="robots" content="noindex">;
+# they must stay crawlable or crawlers never see that tag.
+
+Sitemap: https://www.fiadino.org/sitemap.xml
