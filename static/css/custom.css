@@ -193,7 +193,7 @@ html {
 .job-card-logo[src*="bitpanda"]   { height: 21px; }
 .job-card-logo[src*="zeelo"]      { height: 20px; }
 .job-card-logo[src*="bird"]       { height: 20px; }
-.job-card-logo[src*="eurecat"]    { height: 21px; }
+.job-card-logo[src*="eurecat"]    { height: 25px; }
 
 .job-card-title {
   font-size: 1.08em;
