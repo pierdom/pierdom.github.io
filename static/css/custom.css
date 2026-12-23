@@ -183,6 +183,18 @@ html {
   margin-top: 2px;
 }
 
+/* Logos are sized to equal visual area (height ~ 1/sqrt(aspect ratio)), not equal
+   height: wide wordmarks get shorter, compact ones taller. The link is a fixed
+   96px box so the job titles still line up. */
+.job-card-logo-link { width: 96px; }
+.job-card-logo[src*="typeform"]   { height: 15px; }
+.job-card-logo[src*="docplanner"] { height: 16px; }
+.job-card-logo[src*="moss"]       { height: 18px; }
+.job-card-logo[src*="bitpanda"]   { height: 21px; }
+.job-card-logo[src*="zeelo"]      { height: 20px; }
+.job-card-logo[src*="bird"]       { height: 20px; }
+.job-card-logo[src*="eurecat"]    { height: 25px; }
+
 .job-card-title {
   font-size: 1.08em;
   font-weight: bold;
@@ -675,6 +687,9 @@ html {
 .positioning a { color: rgb(var(--color-primary-700)); text-decoration: underline; text-underline-offset: 3px; }
 .dark .positioning a { color: rgb(var(--color-primary-300)); }
 .positioning a:hover { text-decoration-thickness: 2px; }
+.pub-archive-note a { color: rgb(var(--color-primary-700)); text-decoration: underline; text-underline-offset: 3px; }
+.dark .pub-archive-note a { color: rgb(var(--color-primary-300)); }
+.pub-archive-note a:hover { text-decoration-thickness: 2px; }
 
 .faq-item { border-bottom: 1px solid rgba(0,0,0,0.1); padding: 16px 0; }
 .dark .faq-item { border-bottom-color: rgba(255,255,255,0.12); }
